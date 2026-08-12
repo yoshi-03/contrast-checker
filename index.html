@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charest="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>コントラスト・キャリパー</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>コントラスト・キャリパー</h1>
+    </header>
+
+    <main>
+        <section aria-labelledby="checker-heading">
+            <h2 id="checker-heading">カラー入力</h2>
+
+            <div>
+                <label for="bg-hex">背景色</label>
+                <input type="color" id="bg-picker" value="#FFFFFF">
+                <input type="text" id="bg-hex" value="#FFFFFF">
+            </div>
+
+            <button type="button" id="swap-btn">反転</button>
+
+            <div>
+               <label for="fg-hex">文字色</label>
+               <input type="color" id="fg-picker" value="#333333">
+               <input type="text" id="fg-hex" value="#333333"> 
+            </div>
+        </section>
+
+        <section aria-labelledby="preview-heading">
+            <h2 id="preview-heading">プレビュー</h2>
+            <div id="preview-pane">
+                <p>見出しの見え方</p>
+                <p>実際の配色で本文テキストがどのように見えるかを確認できます。</p>
+            </div>
+        </section>
+
+        <section aria-labelledby="result-heading">
+            <h2 id="result-heading">判定結果</h2>
+            <div id="result-live" aria-live="polite">
+                <p>コントラスト比: <span id="ratio-value">21.00</span> : 1</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>    
+</html>
