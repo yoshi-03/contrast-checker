@@ -46,3 +46,14 @@ button {
     padding: 0.5rem 1rem;
     cursor: pointer;
 }
+
+#result-live ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#result-live li {
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #eee;
+}
