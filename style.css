@@ -57,3 +57,23 @@ button {
     padding: 0.4rem 0;
     border-bottom: 1px solid #eee;
 }
+
+input:focus-visible,
+button:focus-visible {
+    outline: 3px solid #1E88E5;
+    outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+    main > section:first-of-type > div {
+        flex-wrap: wrap;
+    }
+    label {
+        width: 100%;
+    }
+
+    #swap-btn {
+        margin: 0,5rem auto;
+        display: block;
+    }
+}
