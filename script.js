@@ -85,7 +85,7 @@ function render() {
     setIndicator('ind-large-aaa', ratio >= 4.5);
 
     const previewPane = document.getElementById('preview-pane');
-    previewPane.style.backgroudColor = bgHex.value;
+    previewPane.style.backgroundColor = bgHex.value;
     previewPane.style.color = fgHex.value;
 }
 
